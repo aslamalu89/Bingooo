@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "445491327694",
+    "project_id": "bingo-113dd",
+    "storage_bucket": "bingo-113dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445491327694:android:411250de9f7d3a8253169f",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB7Mn26D9TarDNkDPgdt_6PsfN8u2yk3I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445491327694:android:55f7770686caa83a53169f",
+        "android_client_info": {
+          "package_name": "com.user.bingo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB7Mn26D9TarDNkDPgdt_6PsfN8u2yk3I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
